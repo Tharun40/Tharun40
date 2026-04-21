@@ -30,13 +30,11 @@
     <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
   </a>
 
-  <a href="https://linkedin.com/in/linkedin.com/in/tharun-s-s-57813039b
-
-">
+  <a href="https://linkedin.com/in/tharun-s-s-57813039b">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
   </a>
 
-  <a href="https://instagram.com/https://www.instagram.com/darkside._2.0?igsh=M281NGIyaHk0eWR0">
+  <a href="https://instagram.com/darkside._2.0">
     <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
   </a>
 </p>
