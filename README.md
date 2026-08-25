@@ -53,7 +53,10 @@
 
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=Tharun40&style=flat-square&color=blue" alt="Profile Visits"/>
+<img
+ src="https://komarev.com/ghpvc/?username=Tharun40&style=flat-square&color=blue"
+ alt="Profile Visits"
+/>
 
 </div>
 
@@ -100,9 +103,9 @@
 
 <h3>⚙️ Automation & APIs</h3>
 
-<p>
-  <strong>n8n</strong> • <strong>REST APIs</strong> • <strong>Postman</strong>
-</p>
+<br>
+
+<strong>n8n</strong> • <strong>REST APIs</strong> • <strong>Postman</strong>
 
 </td>
 
@@ -122,13 +125,12 @@
 
 <h3>🎨 Design</h3>
 
-<p>
-  <strong>UI/UX Design</strong>
-</p>
+<strong>UI/UX Design</strong>
 
 </td>
 
 </tr>
+
 </table>
 
 </p>
@@ -150,7 +152,7 @@
 
 ### 📧 Email Summarization Workflow
 
-A workflow-based application designed to process emails and generate concise summaries, combining automation with API-based services.
+A workflow-based application designed to process emails and generate concise summaries using automation and API-based services.
 
 ### ⚙️ Workflow Automation
 
@@ -163,8 +165,14 @@ Building practical automation workflows using **n8n** and **REST APIs** to conne
 ## 📊 GitHub Stats
 
 <div align="center">
+
   <br/>
-  <img src="https://streak-stats.demolab.com?user=Tharun40&theme=dark&hide_border=true" alt="GitHub Streak" />
+
+<img
+ src="https://streak-stats.demolab.com?user=Tharun40&theme=dark&hide_border=true"
+ alt="GitHub Streak"
+/>
+
 </div>
 
 ---
