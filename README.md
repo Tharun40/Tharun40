@@ -5,14 +5,24 @@
   Hi, I'm <strong>Tharun S S</strong>
 </h1>
 
-<h3>Full Stack Developer | React • Node.js • ASP.NET • SQL</h3>
+<h3>Full-Stack Developer | Web Development • Automation • UI/UX</h3>
 
 <div align="left">
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
-    I build full-stack web applications with a focus on performance, clean architecture, and real-world usability.  
-    Currently working on projects involving authentication systems, admin dashboards, and scalable backend APIs.
+    I build full-stack web applications with a focus on practical solutions,
+    clean interfaces, and real-world usability.
+  </p>
+
+  <p>
+    Currently working with modern web technologies while exploring
+    workflow automation using <strong>n8n</strong> and <strong>REST APIs</strong>.
+  </p>
+
+  <p>
+    I enjoy turning ideas into functional web products and continuously
+    improving my development and problem-solving skills.
   </p>
 
   <p>
@@ -23,26 +33,29 @@
     <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
   </p>
 
-<h3>🌐 Socials</h3>
-  
+<h3>🌐 Connect With Me</h3>
+
 <p align="left">
   <a href="https://github.com/Tharun40">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
   <a href="https://linkedin.com/in/tharun-s-s-57813039b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
   <a href="https://instagram.com/darkside._2.0">
-    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
-  <img src="https://komarev.com/ghpvc/?username=Tharun40&style=flat-square&color=blue" alt="Profile Visit"/>
+<img src="https://komarev.com/ghpvc/?username=Tharun40&style=flat-square&color=blue" alt="Profile Visits"/>
+
 </div>
 
 <br clear="all" />
+
+---
 
 ## 🛠️ Skills
 
@@ -50,14 +63,15 @@
 <table>
 <tr>
 <td width="50%" align="center">
+
 <h3>💻 Programming Languages</h3>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,csharp,python,typescript" />
-<br/><br/>
 
 </td>
 
 <td width="50%" align="center">
+
 <h3>📚 Frameworks & Libraries</h3>
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,aspnet,bootstrap,tailwind" />
@@ -67,26 +81,84 @@
 
 <tr>
 <td width="50%" align="center">
+
 <h3>🗄️ Databases</h3>
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
-<br/><br/>
 
 </td>
 
 <td width="50%" align="center">
+
+<h3>⚙️ Automation & APIs</h3>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postman" />
+</p>
+
+<strong>n8n</strong> • <strong>REST APIs</strong>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
 <h3>🧰 Tools & Platforms</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🎨 Design</h3>
+
+<p>
+  UI/UX Design
+</p>
 
 </td>
 </tr>
 </table>
 </p>
 
+---
+
+## 🚀 What I Build
+
+* 🌐 Full-stack web applications
+* ⚙️ Workflow automations using **n8n**
+* 🔗 Applications integrating **REST APIs**
+* 🎨 User-focused interfaces and UI/UX
+* 🔐 Authentication and admin-based systems
+* 🗄️ Applications connected to relational and NoSQL databases
+
+---
+
+## 📌 Featured Projects
+
+### 📧 AI Email Summarizer
+
+An application/workflow designed to process emails and generate concise summaries, combining web development with automation.
+
+### ⚙️ Workflow Automation
+
+Building practical automation workflows using **n8n** and APIs to connect services and simplify repetitive tasks.
+
+> More projects and experiments are continuously being added.
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
   <br/>
-  <img src="https://streak-stats.demolab.com?user=Tharun40&theme=dark&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=Tharun40&theme=dark&hide_border=true" alt="GitHub Streak" />
 </div>
+
+---
+
+<p align="center">
+  <i>Building. Learning. Improving. One project at a time.</i>
+</p>
