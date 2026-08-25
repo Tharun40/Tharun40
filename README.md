@@ -1,4 +1,4 @@
-<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
+<img align="center" alt="Banner" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-ed8b-4bc8-b607-4fbf6d7e4866.gif"/>
 
 <h1 align="left">
   <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
@@ -8,6 +8,7 @@
 <h3>Full-Stack Developer | Web Development • Automation • UI/UX</h3>
 
 <div align="left">
+
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
@@ -16,12 +17,12 @@
   </p>
 
   <p>
-    Currently working with modern web technologies while exploring
-    workflow automation using <strong>n8n</strong> and <strong>REST APIs</strong>.
+    I'm also exploring workflow automation using <strong>n8n</strong> and
+    <strong>REST APIs</strong> to build useful and connected applications.
   </p>
 
   <p>
-    I enjoy turning ideas into functional web products and continuously
+    I enjoy turning ideas into functional products while continuously
     improving my development and problem-solving skills.
   </p>
 
@@ -33,23 +34,26 @@
     <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
   </p>
 
-<h3>🌐 Connect With Me</h3>
+  <h3>🌐 Connect With Me</h3>
 
-<p align="left">
-  <a href="https://github.com/Tharun40">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <p align="left">
+    <a href="https://github.com/Tharun40">
+      <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
 
-  <a href="https://linkedin.com/in/tharun-s-s-57813039b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+```
+<a href="https://linkedin.com/in/tharun-s-s-57813039b">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-  <a href="https://instagram.com/darkside._2.0">
-    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+<a href="https://instagram.com/darkside._2.0">
+  <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+```
 
-<img src="https://komarev.com/ghpvc/?username=Tharun40&style=flat-square&color=blue" alt="Profile Visits"/>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=Tharun40&style=flat-square&color=blue" alt="Profile Visits"/>
 
 </div>
 
@@ -60,13 +64,15 @@
 ## 🛠️ Skills
 
 <p align="center">
+
 <table>
 <tr>
+
 <td width="50%" align="center">
 
 <h3>💻 Programming Languages</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,csharp,python,typescript" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,csharp,typescript" />
 
 </td>
 
@@ -74,12 +80,14 @@
 
 <h3>📚 Frameworks & Libraries</h3>
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,aspnet,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind,aspnet" />
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" align="center">
 
 <h3>🗄️ Databases</h3>
@@ -93,15 +101,15 @@
 <h3>⚙️ Automation & APIs</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postman" />
+  <strong>n8n</strong> • <strong>REST APIs</strong> • <strong>Postman</strong>
 </p>
 
-<strong>n8n</strong> • <strong>REST APIs</strong>
-
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" align="center">
 
 <h3>🧰 Tools & Platforms</h3>
@@ -115,12 +123,14 @@
 <h3>🎨 Design</h3>
 
 <p>
-  UI/UX Design
+  <strong>UI/UX Design</strong>
 </p>
 
 </td>
+
 </tr>
 </table>
+
 </p>
 
 ---
@@ -132,19 +142,19 @@
 * 🔗 Applications integrating **REST APIs**
 * 🎨 User-focused interfaces and UI/UX
 * 🔐 Authentication and admin-based systems
-* 🗄️ Applications connected to relational and NoSQL databases
+* 🗄️ Applications using relational and NoSQL databases
 
 ---
 
 ## 📌 Featured Projects
 
-### 📧 AI Email Summarizer
+### 📧 Email Summarization Workflow
 
-An application/workflow designed to process emails and generate concise summaries, combining web development with automation.
+A workflow-based application designed to process emails and generate concise summaries, combining automation with API-based services.
 
 ### ⚙️ Workflow Automation
 
-Building practical automation workflows using **n8n** and APIs to connect services and simplify repetitive tasks.
+Building practical automation workflows using **n8n** and **REST APIs** to connect services and simplify repetitive tasks.
 
 > More projects and experiments are continuously being added.
 
@@ -160,5 +170,5 @@ Building practical automation workflows using **n8n** and APIs to connect servic
 ---
 
 <p align="center">
-  <i>Building. Learning. Improving. One project at a time.</i>
+  <i>Building. Learning. Improving.</i>
 </p>
